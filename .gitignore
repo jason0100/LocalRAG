@@ -1,0 +1,25 @@
+# --- 編譯產出與暫存 ---
+[Bb]in/
+[Obj]j/
+[Log]s/
+/TestResults/
+
+# --- Visual Studio 專用 ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- 封裝與依賴 ---
+*.nupkg
+/packages/
+/node_modules/
+/publish/
+
+# --- 作業系統暫存 ---
+.DS_Store
+Thumbs.db
+obj/
+restore_log.txt
+build_log.txt
